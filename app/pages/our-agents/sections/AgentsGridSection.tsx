@@ -11,7 +11,7 @@ const agents = [
 
 export function AgentsGridSection() {
   return (
-    <section className="bg-paradise-surface px-4 pb-20 sm:px-6 lg:px-[100px]">
+    <section className="bg-white px-4 pb-20 sm:px-6 lg:px-[100px]">
       <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3 lg:gap-8">
         {agents.map((agent) => (
           <article key={agent.id}>
