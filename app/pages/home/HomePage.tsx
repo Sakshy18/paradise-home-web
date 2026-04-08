@@ -5,6 +5,7 @@ import { AutoCarouselSection } from "./sections/AutoCarouselSection";
 import { ComfortPrioritySection } from "./sections/ComfortPrioritySection";
 import { HeroSection } from "./sections/HeroSection";
 import { ScrollablePropertiesSection } from "./sections/ScrollablePropertiesSection";
+import { TourHouseSection } from "./sections/TourHouseSection";
 
 export function HomePage() {
   return (
@@ -16,6 +17,7 @@ export function HomePage() {
         <AutoCarouselSection />
         <AboutUsSection />
         <ComfortPrioritySection />
+        <TourHouseSection />
       </main>
     </div>
   );
