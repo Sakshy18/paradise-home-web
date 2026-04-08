@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
 import { Mulish } from "next/font/google";
+
+import { SiteFooter } from "@/components/layout/site-footer";
+
 import "./globals.css";
 
 const mulish = Mulish({
@@ -19,7 +22,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${mulish.variable} h-full antialiased`}>
-      <body className="min-h-full bg-white text-paradise-dark">{children}</body>
+      <body className="min-h-full bg-white text-paradise-dark">
+        {children}
+        <SiteFooter />
+      </body>
     </html>
   );
 }

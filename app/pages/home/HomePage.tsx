@@ -4,6 +4,7 @@ import { AboutUsSection } from "./sections/AboutUsSection";
 import { AutoCarouselSection } from "./sections/AutoCarouselSection";
 import { ComfortPrioritySection } from "./sections/ComfortPrioritySection";
 import { HeroSection } from "./sections/HeroSection";
+import { WhatClientsSaySection } from "./sections/WhatClientsSaySection";
 import { ScrollablePropertiesSection } from "./sections/ScrollablePropertiesSection";
 import { TourHouseSection } from "./sections/TourHouseSection";
 import { OurAgentsSection } from "./sections/OurAgentsSection";
@@ -20,6 +21,7 @@ export function HomePage() {
         <ComfortPrioritySection />
         <TourHouseSection />
         <OurAgentsSection />
+        <WhatClientsSaySection />
       </main>
     </div>
   );
