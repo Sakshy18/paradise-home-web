@@ -51,7 +51,7 @@ export function SiteFooter() {
               ))}
             </div>
             <div className="flex flex-wrap items-center justify-center gap-6 lg:justify-end">
-              <Link href="#">Privacy Policy</Link>
+              <Link href="/pages/privacy-policy">Privacy Policy</Link>
               <Link href="#">Terms &amp; Conditions</Link>
             </div>
           </div>
