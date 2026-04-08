@@ -3,5 +3,5 @@ export const primaryNavigation = [
   { label: "Our Agents", href: "/pages/our-agents" },
   { label: "Properties", href: "#" },
   { label: "Blog", href: "#" },
-  { label: "Contact Us", href: "#" },
+  { label: "Contact Us", href: "/pages/contact-us" },
 ] as const;

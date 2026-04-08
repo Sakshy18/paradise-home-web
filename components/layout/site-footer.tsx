@@ -19,7 +19,7 @@ function SocialIcon({ label, children }: { label: string; children: ReactNode })
 
 export function SiteFooter() {
   return (
-    <footer className="bg-paradise-surface pb-6 pt-20">
+    <footer className="bg-white pb-6 pt-20">
       <Container>
         <div className="text-center">
           <p className="text-[18px] font-light leading-[1.55] tracking-[-0.02em] text-paradise-dark">(229) 555-0109</p>
