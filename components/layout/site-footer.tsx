@@ -10,7 +10,7 @@ function SocialIcon({ label, children }: { label: string; children: ReactNode })
     <a
       href="#"
       aria-label={label}
-      className="inline-flex size-12 items-center justify-center rounded-full bg-paradise-dark text-white"
+      className="inline-flex size-12 items-center justify-center rounded-full bg-paradise-dark text-white transition-[background-color,transform,box-shadow] duration-300 ease-out hover:-translate-y-0.5 hover:bg-black hover:shadow-[0_12px_26px_-14px_rgba(0,0,0,0.7)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-paradise-dark focus-visible:ring-offset-2 active:translate-y-0"
     >
       {children}
     </a>
@@ -45,20 +45,24 @@ export function SiteFooter() {
           <div className="flex flex-col gap-4 text-center lg:flex-row lg:items-center lg:justify-between lg:text-left">
             <div className="flex flex-wrap items-center justify-center gap-6 lg:justify-start">
               {primaryNavigation.map((item) => (
-                <Link key={item.label} href={item.href}>
+                <Link key={item.label} href={item.href} className="transition-colors duration-200 hover:text-black">
                   {item.label}
                 </Link>
               ))}
             </div>
             <div className="flex flex-wrap items-center justify-center gap-6 lg:justify-end">
-              <Link href="/pages/privacy-policy">Privacy Policy</Link>
-              <Link href="#">Terms &amp; Conditions</Link>
+              <Link href="/pages/privacy-policy" className="transition-colors duration-200 hover:text-black">
+                Privacy Policy
+              </Link>
+              <Link href="#" className="transition-colors duration-200 hover:text-black">
+                Terms &amp; Conditions
+              </Link>
             </div>
           </div>
         </div>
 
         <p className="pt-6 text-center text-[16px] font-light leading-[1.5] tracking-[-0.02em] text-paradise-dark">
-          Copyright © 2024 paradise, All Rights Reserved.
+          Copyright © 2026 Paradise, All Rights Reserved.
         </p>
       </Container>
     </footer>

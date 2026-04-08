@@ -1,7 +1,6 @@
-import Image from "next/image";
-
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
+import { SuspenseImage } from "@/components/ui/suspense-image";
 import { PropertySearchBar } from "./SearchSection";
 
 export function HeroSection() {
@@ -15,8 +14,8 @@ export function HeroSection() {
             Across The World
           </h1>
           <p className="mx-auto mt-3 max-w-[620px] text-base leading-[1.5] tracking-[-0.02em] text-paradise-dark/80">
-            It is a long established fact that a reader will be distracted by the readable content of a page when
-            looking at its layout.
+            Discover homes that match your lifestyle, budget, and timeline with local experts guiding every step from
+            shortlisting to closing.
           </p>
           <Button className="mt-8 px-10">
             Get Started <span className="ml-2">→</span>
@@ -25,7 +24,7 @@ export function HeroSection() {
       </Container>
 
       <div className="relative mt-8 h-[440px] w-full sm:h-[560px] lg:mt-10 lg:h-[618px]">
-        <Image
+        <SuspenseImage
           src="/images/png/hero-interior.jpg"
           alt="Cozy luxury living room interior"
           fill

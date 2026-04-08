@@ -21,7 +21,7 @@ export function PageHero({ title, breadcrumbs }: PageHeroProps) {
             return (
               <li key={`${item.label}-${index}`} className="flex items-center gap-1">
                 {item.href && !isLast ? (
-                  <Link href={item.href} className="transition-opacity hover:opacity-70">
+                  <Link href={item.href} className="transition-[opacity,transform] duration-300 hover:-translate-y-0.5 hover:opacity-70">
                     {item.label}
                   </Link>
                 ) : (

@@ -1,4 +1,5 @@
 import { SiteHeader } from "@/components/layout/site-header";
+import { MotionReveal } from "@/components/ui/motion-reveal";
 
 import { AboutUsSection } from "./sections/AboutUsSection";
 import { AutoCarouselSection } from "./sections/AutoCarouselSection";
@@ -14,14 +15,28 @@ export function HomePage() {
     <div className="min-h-screen bg-white">
       <SiteHeader />
       <main>
-        <HeroSection />
-        <ScrollablePropertiesSection />
-        <AutoCarouselSection />
-        <AboutUsSection />
+        <MotionReveal direction="up" delay={0.07}>
+          <HeroSection />
+        </MotionReveal>
+        <MotionReveal direction="left" delay={0.08}>
+          <ScrollablePropertiesSection />
+        </MotionReveal>
+        <MotionReveal direction="right" delay={0.1}>
+          <AutoCarouselSection />
+        </MotionReveal>
+        <MotionReveal direction="up" delay={0.1}>
+          <AboutUsSection />
+        </MotionReveal>
         <ComfortPrioritySection />
-        <TourHouseSection />
-        <OurAgentsSection />
-        <WhatClientsSaySection />
+        <MotionReveal direction="right" delay={0.1}>
+          <TourHouseSection />
+        </MotionReveal>
+        <MotionReveal direction="left" delay={0.1}>
+          <OurAgentsSection />
+        </MotionReveal>
+        <MotionReveal direction="up" delay={0.07}>
+          <WhatClientsSaySection />
+        </MotionReveal>
       </main>
     </div>
   );

@@ -8,12 +8,12 @@ const touchCards = [
   },
   {
     label: "Address",
-    value: "8502 Preston Rd. Inglewood, Maine",
+    value: "3891 Ranchview Dr. Richardson, California 62639",
     icon: "location" as const,
   },
   {
     label: "Email Us",
-    value: "paradise@demo.com",
+    value: "info@paradise.com",
     icon: "email" as const,
   },
 ] as const;
@@ -25,9 +25,8 @@ export function ContactGetInTouchSection() {
         <div className="text-center">
           <h2 className="text-[30px] font-bold leading-[1.2] text-white">Get in Touch</h2>
           <p className="mx-auto mt-4 max-w-[760px] text-[16px] font-light leading-[1.5] tracking-[-0.02em] text-white">
-            It is a long established fact that a reader will be distracted by the readable content of a page when
-            looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of
-            letters, as opposed to using.
+            Have a question about listings, tours, or financing options? Our team is here to help you find the right
+            property faster and with confidence.
           </p>
         </div>
 
@@ -35,7 +34,7 @@ export function ContactGetInTouchSection() {
           {touchCards.map((card) => (
             <article
               key={card.label}
-              className="flex min-h-[176px] flex-col items-center justify-center border border-[#3a3b3f] px-6 py-6 text-center"
+              className="flex min-h-[176px] flex-col items-center justify-center border border-[#3a3b3f] px-6 py-6 text-center transition-[transform,border-color,background-color] duration-300 ease-out hover:-translate-y-1 hover:border-[#5a5b60] hover:bg-white/[0.03]"
             >
               {card.icon === "call" && <CallIcon />}
               {card.icon === "location" && <LocationIcon />}

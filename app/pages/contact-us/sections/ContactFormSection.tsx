@@ -1,11 +1,11 @@
-import Image from "next/image";
+import { SuspenseImage } from "@/components/ui/suspense-image";
 
 export function ContactFormSection() {
   return (
     <section className="bg-paradise-surface px-4 py-20 sm:px-6 lg:px-[100px]">
       <div className="mx-auto grid w-full max-w-[1240px] gap-12 xl:grid-cols-[604px_minmax(0,1fr)]">
         <div className="relative h-[540px] overflow-hidden bg-white">
-          <Image
+          <SuspenseImage
             src="/images/png/contact-bedroom.png"
             alt="Bedroom interior"
             fill
@@ -36,7 +36,7 @@ export function ContactFormSection() {
 
           <button
             type="submit"
-            className="mt-auto flex w-full items-center justify-center bg-paradise-dark px-8 py-4 text-[16px] font-medium leading-[1.5] tracking-[-0.02em] text-white transition-opacity hover:opacity-90"
+            className="mt-auto flex w-full items-center justify-center bg-paradise-dark px-8 py-4 text-[16px] font-medium leading-[1.5] tracking-[-0.02em] text-white transition-[background-color,transform,box-shadow] duration-300 ease-out hover:-translate-y-0.5 hover:bg-black hover:shadow-[0_12px_28px_-16px_rgba(5,4,14,0.7)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-paradise-dark focus-visible:ring-offset-2 active:translate-y-0"
           >
             Send Message
           </button>

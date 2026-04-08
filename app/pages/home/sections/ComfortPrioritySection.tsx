@@ -4,37 +4,37 @@ const comfortItems = [
   {
     id: "comfort-space",
     title: "Comfort and Space",
-    description: "It is a long established fact that a reader will be distracted by the readable content.",
+    description: "Every property is curated for practical layouts, natural light, and day-to-day comfort.",
     icon: "bed",
   },
   {
     id: "verified-platform",
     title: "Verified Platform",
-    description: "It is a long established fact that a reader will be distracted by the readable content.",
+    description: "Each listing goes through verification checks so you can browse with confidence.",
     icon: "check",
   },
   {
     id: "customer-support",
     title: "Customer Support",
-    description: "It is a long established fact that a reader will be distracted by the readable content.",
+    description: "Our support team is available to guide you from first inquiry to final paperwork.",
     icon: "support",
   },
   {
     id: "best-platform",
     title: "Best Platform",
-    description: "It is a long established fact that a reader will be distracted by the readable content.",
+    description: "Smart filters and neighborhood insights help you compare homes faster.",
     icon: "desktop",
   },
   {
     id: "guaranteed-service",
     title: "Guaranteed Service",
-    description: "It is a long established fact that a reader will be distracted by the readable content.",
+    description: "Dedicated advisors keep your process transparent, timely, and stress-free.",
     icon: "shield",
   },
   {
     id: "best-market-price",
     title: "Best Market Price",
-    description: "It is a long established fact that a reader will be distracted by the readable content.",
+    description: "We benchmark every opportunity against local trends to protect your budget.",
     icon: "dollar",
   },
 ] as const;
@@ -98,7 +98,7 @@ function FeatureIcon({ name }: { name: IconName }) {
 
 export function ComfortPrioritySection() {
   return (
-    <section className="bg-paradise-surface pb-20 pt-20 lg:pb-20 lg:pt-40">
+    <section className="bg-white pb-20 pt-20 lg:pb-20 lg:pt-40">
       <Container>
         <h2 className="text-[36px] font-bold leading-[1.26] tracking-[-0.02em] text-paradise-dark lg:text-[48px]">
           Your Comfort is Our Priority

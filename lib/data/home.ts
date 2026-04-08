@@ -24,20 +24,20 @@ export const propertyTypes = [
 export const exploreProperties = [
   {
     id: "explore-1",
-    title: "Wilde Silang Villa",
-    price: "$250000",
+    title: "Riverside Panorama Villa",
+    price: "$250,000",
     image: "/images/png/explore-property-1.jpg",
   },
   {
     id: "explore-2",
-    title: "Wilde Silang Villa",
-    price: "$180,0000",
+    title: "Downtown Skyview Residence",
+    price: "$180,000",
     image: "/images/png/explore-property-2.jpg",
   },
   {
     id: "explore-3",
-    title: "Henderson Evil Villa",
-    price: "$250000",
+    title: "Henderson Garden Estate",
+    price: "$325,000",
     image: "/images/png/explore-property-3.jpg",
   },
 ] as const;

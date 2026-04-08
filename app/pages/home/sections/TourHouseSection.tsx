@@ -1,24 +1,24 @@
-import Image from "next/image";
-
+import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
+import { SuspenseImage } from "@/components/ui/suspense-image";
 
 export function TourHouseSection() {
   return (
-    <section className="bg-paradise-surface py-14 lg:py-20">
+    <section className="bg-white py-14 lg:py-20">
       <Container>
         <h2 className="text-[36px] font-bold leading-[1.26] tracking-[-0.02em] text-paradise-dark lg:text-[48px]">
           Let’s Tour And See Our House
         </h2>
 
         <div className="mt-8 grid gap-8 lg:mt-12 lg:grid-cols-2 lg:gap-8">
-          <article>
+          <article className="group">
             <div className="relative h-[520px] overflow-hidden bg-white sm:h-[680px] lg:h-[850px]">
-              <Image
+              <SuspenseImage
                 src="/images/png/tour-house-1.jpg"
                 alt="Modern bedroom interior"
                 fill
                 sizes="(max-width: 1024px) 100vw, 604px"
-                className="object-cover"
+                className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]"
               />
             </div>
             <h3 className="mt-4 text-[20px] font-medium leading-[1.5] tracking-[-0.02em] text-paradise-dark">Fill Out the Form</h3>
@@ -28,14 +28,14 @@ export function TourHouseSection() {
             </p>
           </article>
 
-          <article className="lg:pt-40">
+          <article className="group lg:pt-40">
             <div className="relative h-[520px] overflow-hidden bg-white sm:h-[680px] lg:h-[850px]">
-              <Image
+              <SuspenseImage
                 src="/images/png/tour-house-2.jpg"
                 alt="Cozy living room interior"
                 fill
                 sizes="(max-width: 1024px) 100vw, 604px"
-                className="object-cover"
+                className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.02]"
               />
             </div>
             <h3 className="mt-4 text-[20px] font-medium leading-[1.5] tracking-[-0.02em] text-paradise-dark">Let&apos;s Meet Together</h3>
@@ -47,12 +47,9 @@ export function TourHouseSection() {
         </div>
 
         <div className="mt-8 flex justify-center lg:mt-12">
-          <button
-            type="button"
-            className="border border-paradise-dark px-8 py-4 text-[16px] font-medium leading-[1.5] tracking-[-0.02em] text-paradise-dark"
-          >
+          <Button>
             Contact Us
-          </button>
+          </Button>
         </div>
       </Container>
     </section>

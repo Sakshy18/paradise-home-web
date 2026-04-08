@@ -1,4 +1,5 @@
 import { Container } from "@/components/ui/container";
+import { Button } from "@/components/ui/button";
 
 export function AboutUsSection() {
   return (
@@ -15,16 +16,15 @@ export function AboutUsSection() {
 
           <div className="max-w-[620px] lg:justify-self-end">
             <p className="text-[16px] font-light leading-[1.5] tracking-[-0.02em] text-white">
-              It is a long established fact that a reader will be distracted by the readable content of a page when
-              looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution
-              of letters, as opposed to using.
+              We help families and investors find homes that fit how they live today and where they want to be
+              tomorrow, with verified listings and transparent guidance throughout the journey.
             </p>
-            <button
-              type="button"
-              className="mt-12 border border-white px-8 py-4 text-[16px] font-medium leading-[1.5] tracking-[-0.02em] text-white"
+            <Button
+              variant="outline"
+              className="mt-12 !border-white !text-white hover:!border-white hover:!bg-white hover:!text-paradise-dark"
             >
               Book Home Tour
-            </button>
+            </Button>
           </div>
         </div>
       </Container>

@@ -1,10 +1,23 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 import { primaryNavigation } from "@/lib/data/navigation";
 import { Container } from "@/components/ui/container";
 
 export function SiteHeader() {
+  const pathname = usePathname();
+
+  const isActiveLink = (href: string) => {
+    if (href === "#") {
+      return false;
+    }
+
+    return pathname === href || pathname.startsWith(`${href}/`);
+  };
+
   return (
     <header className="border-b border-paradise-gray-100 bg-white">
       <Container>
@@ -15,10 +28,17 @@ export function SiteHeader() {
 
           <div className="ml-auto hidden items-center gap-8 lg:flex">
             <nav aria-label="Primary">
-              <ul className="flex items-center justify-end gap-8 text-base font-light tracking-[-0.02em] text-paradise-dark">
+              <ul className="flex items-center justify-end gap-2 text-base font-light tracking-[-0.02em] text-paradise-gray-700">
                 {primaryNavigation.map((item) => (
                   <li key={item.label}>
-                    <Link className="transition-opacity hover:opacity-70" href={item.href}>
+                    <Link
+                      className={`inline-flex items-center rounded-md px-3 py-2 transition-colors duration-200 ${
+                        isActiveLink(item.href)
+                          ? "font-semibold text-paradise-dark underline decoration-paradise-dark decoration-2 underline-offset-[8px]"
+                          : "text-paradise-gray-700 hover:text-paradise-dark"
+                      }`}
+                      href={item.href}
+                    >
                       {item.label}
                     </Link>
                   </li>

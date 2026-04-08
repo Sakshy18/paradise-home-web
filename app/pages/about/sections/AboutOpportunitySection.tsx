@@ -1,3 +1,5 @@
+import { Button } from "@/components/ui/button";
+
 export function AboutOpportunitySection() {
   return (
     <section className="bg-white px-4 pb-20 pt-10 sm:px-6 lg:px-[100px] lg:pt-10">
@@ -12,16 +14,12 @@ export function AboutOpportunitySection() {
 
         <div>
           <p className="text-[16px] font-light leading-[1.5] tracking-[-0.02em] text-paradise-dark">
-            It is a long established fact that a reader will be distracted by the readable content of a page when
-            looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of
-            letters, as opposed to using.
+            Paradise was built to make premium real estate simpler to access. Our advisors combine local market
+            insight with data-led recommendations so buyers can move confidently.
           </p>
-          <button
-            type="button"
-            className="mt-12 border border-paradise-dark px-8 py-4 text-[16px] font-medium leading-[1.5] tracking-[-0.02em] text-paradise-dark"
-          >
+          <Button className="mt-12">
             Book Home Tour
-          </button>
+          </Button>
         </div>
       </div>
     </section>
