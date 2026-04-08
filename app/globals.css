@@ -2,7 +2,7 @@
 
 @theme inline {
   --font-sans: var(--font-mulish);
-  --font-display: var(--font-righteous);
+  --font-display: var(--font-mulish);
 
   --color-paradise-dark: #05040e;
   --color-paradise-surface: #efefef;
@@ -28,4 +28,27 @@ body {
 a {
   color: inherit;
   text-decoration: none;
+}
+
+@keyframes carousel-loop {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(calc(-50% - 0.5rem));
+  }
+}
+
+.carousel-track {
+  animation: carousel-loop 28s linear infinite;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
