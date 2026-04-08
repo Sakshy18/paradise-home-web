@@ -1,5 +1,5 @@
 export const primaryNavigation = [
-  { label: "About Us", href: "#" },
+  { label: "About Us", href: "/pages/about" },
   { label: "Our Agents", href: "#" },
   { label: "Properties", href: "#" },
   { label: "Blog", href: "#" },

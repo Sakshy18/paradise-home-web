@@ -30,13 +30,13 @@ export function SiteFooter() {
 
           <div className="mt-8 flex items-center justify-center gap-4">
             <SocialIcon label="Facebook">
-              <Image src="/images/svg/facebook.svg" alt="" aria-hidden="true" width={20} height={20} className="size-5 object-contain" />
+              <Image src="/images/svg/facebook.svg" alt="" aria-hidden="true" width={22} height={22} className="size-7 object-contain" />
             </SocialIcon>
             <SocialIcon label="Twitter">
               <Image src="/images/svg/twitter.svg" alt="" aria-hidden="true" width={20} height={20} className="size-5 object-contain" />
             </SocialIcon>
             <SocialIcon label="Instagram">
-              <Image src="/images/svg/instagram.svg" alt="" aria-hidden="true" width={20} height={20} className="size-5 object-contain" />
+              <Image src="/images/svg/instagram.svg" alt="" aria-hidden="true" width={22} height={22} className="size-7 object-contain" />
             </SocialIcon>
           </div>
         </div>
