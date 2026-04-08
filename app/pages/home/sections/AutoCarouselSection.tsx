@@ -1,34 +1,49 @@
-import { Container } from "@/components/ui/container";
-import { clientTestimonials } from "@/lib/data/home";
+import Image from "next/image";
 
-const loopedTestimonials = [...clientTestimonials, ...clientTestimonials];
+import { exploreProperties } from "@/lib/data/home";
+
+const loopedExploreProperties = [...exploreProperties, ...exploreProperties];
 
 export function AutoCarouselSection() {
   return (
-    <section className="bg-paradise-surface py-12 lg:py-16">
-      <Container>
-        <div className="mb-6 text-center lg:mb-8">
-          <p className="text-xs uppercase tracking-[0.2em] text-paradise-gray-700">Testimonials</p>
-          <h2 className="font-display mt-2 text-3xl leading-tight text-paradise-dark lg:text-4xl">What Our Clients Say</h2>
-        </div>
+    <section className="overflow-hidden bg-white pb-24 pt-12 sm:pt-14 lg:pb-40 lg:pt-20">
+      <div className="px-4 sm:px-6 lg:px-[100px]">
+        <h2 className="text-[36px] font-bold leading-[1.26] tracking-[-0.02em] text-paradise-dark lg:text-[48px]">
+          Explore Properties
+        </h2>
+      </div>
 
-        <div className="overflow-hidden">
-          <ul className="carousel-track flex w-max gap-4 motion-reduce:animate-none">
-            {loopedTestimonials.map((item, index) => (
-              <li
-                key={`${item.id}-${index}`}
-                className="w-[300px] shrink-0 rounded-2xl bg-white p-6 shadow-[0_10px_24px_rgba(5,4,14,0.08)] sm:w-[360px]"
-              >
-                <p className="text-sm leading-7 text-paradise-dark/80">“{item.quote}”</p>
-                <div className="mt-5 border-t border-paradise-gray-100 pt-4">
-                  <p className="font-semibold text-paradise-dark">{item.name}</p>
-                  <p className="text-sm text-paradise-gray-700">{item.role}</p>
+      <div className="relative mt-8 h-[440px] sm:h-[560px] lg:mt-12 lg:h-[680px]">
+        <ul className="explore-carousel-track absolute left-1/2 top-0 flex -translate-x-1/2 gap-[20px] md:gap-7 lg:gap-8 motion-reduce:animate-none">
+          {loopedExploreProperties.map((property, index) => (
+            <li key={`${property.id}-${index}`} className="w-[700px] shrink-0 md:w-[860px] lg:w-[1100px]">
+              <div className="relative h-[360px] overflow-hidden bg-[#f7f7f7] md:h-[480px] lg:h-[600px]">
+                <Image
+                  src={property.image}
+                  alt={property.title}
+                  fill
+                  sizes="(max-width: 768px) 700px, (max-width: 1280px) 860px, 1100px"
+                  className="object-cover"
+                />
+              </div>
+
+              <div className="mt-3 flex items-center gap-4 md:mt-4 md:gap-6 lg:mt-4 lg:gap-4">
+                <div className="min-w-0 flex-1">
+                  <p className="text-[20px] font-medium leading-[1.5] tracking-[-0.02em] text-paradise-dark">{property.title}</p>
+                  <p className="mt-1 text-[16px] font-light leading-[1.5] tracking-[-0.02em] text-paradise-dark">{property.price}</p>
                 </div>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </Container>
+
+                <button
+                  type="button"
+                  className="border border-paradise-dark px-6 py-3 text-[16px] font-medium leading-[1.5] tracking-[-0.02em] text-paradise-dark lg:px-8 lg:py-4"
+                >
+                  View Details
+                </button>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </div>
     </section>
   );
 }
