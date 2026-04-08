@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 const agents = [
   {
@@ -39,12 +40,12 @@ export function OurAgentsSection() {
       </div>
 
       <div className="mt-8 flex justify-center lg:mt-10">
-        <button
-          type="button"
+        <Link
+          href="/pages/our-agents"
           className="border border-paradise-dark px-8 py-4 text-[16px] font-medium leading-[1.5] tracking-[-0.02em] text-paradise-dark"
         >
           View All
-        </button>
+        </Link>
       </div>
     </section>
   );
