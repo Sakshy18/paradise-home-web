@@ -1,6 +1,8 @@
 import { SiteHeader } from "@/components/layout/site-header";
 
+import { AboutUsSection } from "./sections/AboutUsSection";
 import { AutoCarouselSection } from "./sections/AutoCarouselSection";
+import { ComfortPrioritySection } from "./sections/ComfortPrioritySection";
 import { HeroSection } from "./sections/HeroSection";
 import { ScrollablePropertiesSection } from "./sections/ScrollablePropertiesSection";
 
@@ -12,6 +14,8 @@ export function HomePage() {
         <HeroSection />
         <ScrollablePropertiesSection />
         <AutoCarouselSection />
+        <AboutUsSection />
+        <ComfortPrioritySection />
       </main>
     </div>
   );
