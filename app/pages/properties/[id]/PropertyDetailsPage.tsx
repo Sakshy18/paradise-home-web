@@ -4,6 +4,8 @@ import Link from "next/link";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
 import { Container } from "@/components/ui/container";
+import { MotionReveal } from "@/components/ui/motion-reveal";
+import { SuspenseImage } from "@/components/ui/suspense-image";
 import { type PropertyDetailSpec } from "@/lib/data/property-details";
 
 import { PropertyDetailsTabsSection } from "./sections/PropertyDetailsTabsSection";
@@ -20,7 +22,8 @@ export function PropertyDetailsPage({ property }: PropertyDetailsPageProps) {
 
       <main>
         <Container className="py-10">
-          <nav aria-label="Breadcrumb" className="mb-8">
+          <MotionReveal delay={0.05}>
+            <nav aria-label="Breadcrumb" className="mb-8">
             <ol className="flex flex-wrap items-center gap-1 text-[14px] font-light leading-[1.4] tracking-[-0.02em] text-paradise-dark">
               <li>
                 <Link href="/" className="transition-opacity duration-200 hover:opacity-70">
@@ -56,9 +59,11 @@ export function PropertyDetailsPage({ property }: PropertyDetailsPageProps) {
                 {property.title}
               </li>
             </ol>
-          </nav>
+            </nav>
+          </MotionReveal>
 
           <section className="mb-12 space-y-8">
+            <MotionReveal delay={0.1}>
             <div className="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
               <div>
                 <h1 className="text-[36px] font-bold leading-[1.26] tracking-[-0.02em] text-paradise-dark lg:text-[48px]">{property.title}</h1>
@@ -93,24 +98,32 @@ export function PropertyDetailsPage({ property }: PropertyDetailsPageProps) {
                 </button>
               </div>
             </div>
+            </MotionReveal>
 
-            <PropertyHeroCarousel
-              title={property.title}
-              heroImage={property.heroImage}
-              galleryImages={property.similarProperties.map((item) => item.image)}
-            />
+            <MotionReveal delay={0.05}>
+              <PropertyHeroCarousel
+                title={property.title}
+                heroImage={property.heroImage}
+                galleryImages={property.similarProperties.map((item) => item.image)}
+              />
+            </MotionReveal>
           </section>
 
-          <PropertyDetailsTabsSection property={property} />
+          <MotionReveal delay={0.1}>
+            <PropertyDetailsTabsSection property={property} />
+          </MotionReveal>
 
           <section className="mt-20">
-            <h2 className="text-[48px] font-bold leading-[1.26] tracking-[-0.02em] text-paradise-dark">Similar Properties</h2>
+            <MotionReveal delay={0.05}>
+              <h2 className="text-[48px] font-bold leading-[1.26] tracking-[-0.02em] text-paradise-dark">Similar Properties</h2>
+            </MotionReveal>
 
             <div className="mt-12 grid gap-8 md:grid-cols-2 md:gap-8">
               {property.similarProperties.map((similarProperty) => (
-                <article key={similarProperty.id} className="space-y-4">
+                <MotionReveal key={similarProperty.id} delay={0.1}>
+                  <article className="space-y-4">
                   <div className="relative h-[260px] overflow-hidden bg-[#f7f7f7] lg:h-[400px]">
-                    <Image
+                    <SuspenseImage
                       src={similarProperty.image}
                       alt={similarProperty.title}
                       fill
@@ -132,7 +145,8 @@ export function PropertyDetailsPage({ property }: PropertyDetailsPageProps) {
                       View Details
                     </Link>
                   </div>
-                </article>
+                  </article>
+                </MotionReveal>
               ))}
             </div>
           </section>

@@ -3,6 +3,8 @@
 import Image from "next/image";
 import { useEffect, useMemo, useState } from "react";
 
+import { SuspenseImage } from "@/components/ui/suspense-image";
+
 type PropertyHeroCarouselProps = {
   title: string;
   heroImage: string;
@@ -69,12 +71,12 @@ export function PropertyHeroCarousel({ title, heroImage, galleryImages }: Proper
   return (
     <div className="relative h-[260px] overflow-hidden bg-[#f7f7f7] sm:h-[420px] lg:h-[540px]">
       <div className={`absolute inset-0 transition-all duration-250 ease-out ${currentExitClass}`}>
-        <Image src={images[currentIndex]} alt={title} fill priority sizes="(max-width: 1024px) 100vw, 1240px" className="object-cover" />
+        <SuspenseImage src={images[currentIndex]} alt={title} fill priority sizes="(max-width: 1024px) 100vw, 1240px" className="object-cover" />
       </div>
 
       {pendingIndex !== null ? (
         <div className={`absolute inset-0 transition-all duration-250 ease-out ${incomingClass}`}>
-          <Image src={images[pendingIndex]} alt={title} fill sizes="(max-width: 1024px) 100vw, 1240px" className="object-cover" />
+          <SuspenseImage src={images[pendingIndex]} alt={title} fill sizes="(max-width: 1024px) 100vw, 1240px" className="object-cover" />
         </div>
       ) : null}
 

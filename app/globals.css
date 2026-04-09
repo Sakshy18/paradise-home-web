@@ -98,3 +98,13 @@ body {
   border: 0;
   background: transparent;
 }
+
+.emi-range::-webkit-slider-runnable-track {
+  background: transparent;
+  border: 0;
+}
+
+.emi-range::-moz-range-track {
+  background: transparent;
+  border: 0;
+}

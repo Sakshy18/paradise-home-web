@@ -1,5 +1,5 @@
-import Image from "next/image";
-
+import { MotionReveal } from "@/components/ui/motion-reveal";
+import { SuspenseImage } from "@/components/ui/suspense-image";
 import { type PropertyDetailSpec } from "@/lib/data/property-details";
 
 type PropertyDescriptionsTabSectionProps = {
@@ -9,13 +9,13 @@ type PropertyDescriptionsTabSectionProps = {
 export function PropertyDescriptionsTabSection({ property }: PropertyDescriptionsTabSectionProps) {
   return (
     <div className="space-y-12">
-      <div className="space-y-6 text-[16px] font-light leading-[1.55] tracking-[-0.02em] text-paradise-dark">
+      <MotionReveal delay={0.05} className="space-y-6 text-[16px] font-light leading-[1.55] tracking-[-0.02em] text-paradise-dark">
         {property.descriptionParagraphs.map((paragraph, index) => (
           <p key={`${property.id}-paragraph-${index}`}>{paragraph}</p>
         ))}
-      </div>
+      </MotionReveal>
 
-      <div className="space-y-4">
+      <MotionReveal delay={0.1} className="space-y-4">
         <h3 className="text-[18px] font-medium leading-[1.55] tracking-[-0.02em] text-paradise-dark">Details</h3>
 
         <div className="border border-paradise-gray-200">
@@ -35,14 +35,20 @@ export function PropertyDescriptionsTabSection({ property }: PropertyDescription
             </div>
           ))}
         </div>
-      </div>
+      </MotionReveal>
 
-      <div className="space-y-4">
+      <MotionReveal delay={0.05} className="space-y-4">
         <h3 className="text-[18px] font-medium leading-[1.55] tracking-[-0.02em] text-paradise-dark">Location</h3>
         <div className="relative h-[300px] overflow-hidden bg-[#f7f7f7] md:h-[420px]">
-          <Image src={property.locationImage} alt={`${property.title} location`} fill sizes="(max-width: 1024px) 100vw, 816px" className="object-cover" />
+          <SuspenseImage
+            src={property.locationImage}
+            alt={`${property.title} location`}
+            fill
+            sizes="(max-width: 1024px) 100vw, 816px"
+            className="object-cover"
+          />
         </div>
-      </div>
+      </MotionReveal>
     </div>
   );
 }

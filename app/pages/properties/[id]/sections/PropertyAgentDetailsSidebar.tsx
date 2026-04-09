@@ -1,5 +1,5 @@
-import Image from "next/image";
-
+import { MotionReveal } from "@/components/ui/motion-reveal";
+import { SuspenseImage } from "@/components/ui/suspense-image";
 import { type PropertyDetailSpec } from "@/lib/data/property-details";
 
 type PropertyAgentDetailsSidebarProps = {
@@ -8,13 +8,17 @@ type PropertyAgentDetailsSidebarProps = {
 
 export function PropertyAgentDetailsSidebar({ property }: PropertyAgentDetailsSidebarProps) {
   return (
-    <aside className="self-start border border-paradise-gray-100 bg-white p-4 shadow-[0_32px_64px_0_rgba(0,0,0,0.06)] lg:sticky lg:top-8">
+    <MotionReveal
+      delay={0.1}
+      direction="right"
+      className="self-start border border-paradise-gray-100 bg-white p-4 shadow-[0_32px_64px_0_rgba(0,0,0,0.06)] lg:sticky lg:top-8"
+    >
       <p className="text-[18px] font-medium leading-[1.55] tracking-[-0.02em] text-paradise-dark">Agent Details</p>
 
       <div className="mt-6 border-b border-paradise-gray-200 pb-4">
         <div className="flex items-start gap-4">
           <div className="relative size-16 overflow-hidden bg-white">
-            <Image src={property.agent.avatar} alt={property.agent.name} fill sizes="64px" className="object-cover" />
+            <SuspenseImage src={property.agent.avatar} alt={property.agent.name} fill sizes="64px" className="object-cover" />
           </div>
           <div>
             <p className="text-[20px] font-medium leading-[1.5] tracking-[-0.02em] text-paradise-dark">{property.agent.name}</p>
@@ -69,6 +73,6 @@ export function PropertyAgentDetailsSidebar({ property }: PropertyAgentDetailsSi
           Send Enquiry
         </button>
       </form>
-    </aside>
+    </MotionReveal>
   );
 }

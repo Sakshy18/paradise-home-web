@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { AnimatePresence, motion } from "framer-motion";
 
 import { type PropertyDetailSpec, type PropertyTabId } from "@/lib/data/property-details";
 
@@ -48,10 +49,52 @@ export function PropertyDetailsTabsSection({ property }: PropertyDetailsTabsSect
           })}
         </div>
 
-        {activeTab === "descriptions" ? <PropertyDescriptionsTabSection property={property} /> : null}
-        {activeTab === "features" ? <PropertyFeaturesTabSection /> : null}
-        {activeTab === "mortgage-calculator" ? <PropertyMortgageCalculatorTabSection /> : null}
-        {activeTab === "book-home-tour" ? <PropertyBookHomeTourTabSection /> : null}
+        <AnimatePresence mode="wait">
+          {activeTab === "descriptions" ? (
+            <motion.div
+              key="descriptions"
+              initial={{ opacity: 0, y: 14 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -10 }}
+              transition={{ duration: 0.3, delay: 0.05 }}
+            >
+              <PropertyDescriptionsTabSection property={property} />
+            </motion.div>
+          ) : null}
+          {activeTab === "features" ? (
+            <motion.div
+              key="features"
+              initial={{ opacity: 0, y: 14 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -10 }}
+              transition={{ duration: 0.3, delay: 0.05 }}
+            >
+              <PropertyFeaturesTabSection />
+            </motion.div>
+          ) : null}
+          {activeTab === "mortgage-calculator" ? (
+            <motion.div
+              key="mortgage"
+              initial={{ opacity: 0, y: 14 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -10 }}
+              transition={{ duration: 0.3, delay: 0.05 }}
+            >
+              <PropertyMortgageCalculatorTabSection />
+            </motion.div>
+          ) : null}
+          {activeTab === "book-home-tour" ? (
+            <motion.div
+              key="book-home-tour"
+              initial={{ opacity: 0, y: 14 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -10 }}
+              transition={{ duration: 0.3, delay: 0.05 }}
+            >
+              <PropertyBookHomeTourTabSection />
+            </motion.div>
+          ) : null}
+        </AnimatePresence>
       </div>
 
       <PropertyAgentDetailsSidebar property={property} />
