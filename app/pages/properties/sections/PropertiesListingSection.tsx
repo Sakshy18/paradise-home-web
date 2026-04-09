@@ -80,12 +80,12 @@ export function PropertiesListingSection() {
                   <p className="mt-1 text-[16px] font-light leading-[1.5] tracking-[-0.02em] text-paradise-dark">{property.price}</p>
                 </div>
 
-                <button
-                  type="button"
+                <Link
+                  href={`/pages/properties/${property.id}`}
                   className="inline-flex h-[48px] items-center justify-center border border-paradise-dark px-8 text-[16px] font-medium leading-[1.5] tracking-[-0.02em] text-paradise-dark transition-colors duration-200 hover:bg-paradise-dark hover:text-white"
                 >
                   View Details
-                </button>
+                </Link>
               </div>
             </article>
           ))}
