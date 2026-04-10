@@ -17,7 +17,7 @@ export function AboutOpportunitySection() {
             Paradise was built to make premium real estate simpler to access. Our advisors combine local market
             insight with data-led recommendations so buyers can move confidently.
           </p>
-          <Button className="mt-12">
+          <Button href="/pages/contact-us" className="mt-12">
             Book Home Tour
           </Button>
         </div>

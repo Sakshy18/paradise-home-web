@@ -20,6 +20,7 @@ export function AboutUsSection() {
               tomorrow, with verified listings and transparent guidance throughout the journey.
             </p>
             <Button
+              href="/pages/contact-us"
               variant="outline"
               className="mt-12 !border-white !text-white hover:!border-white hover:!bg-white hover:!text-paradise-dark"
             >

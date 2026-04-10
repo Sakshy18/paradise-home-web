@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
 import { Container } from "@/components/ui/container";
 import { MotionReveal } from "@/components/ui/motion-reveal";
@@ -153,7 +152,7 @@ export function PropertyDetailsPage({ property }: PropertyDetailsPageProps) {
         </Container>
       </main>
 
-      <SiteFooter />
+    
     </div>
   );
 }

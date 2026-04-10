@@ -17,7 +17,7 @@ export function HeroSection() {
             Discover homes that match your lifestyle, budget, and timeline with local experts guiding every step from
             shortlisting to closing.
           </p>
-          <Button className="mt-8 px-10">
+          <Button href="/pages/properties" className="mt-8 px-10">
             Get Started <span className="ml-2">→</span>
           </Button>
         </div>

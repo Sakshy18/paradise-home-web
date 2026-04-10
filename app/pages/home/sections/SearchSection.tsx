@@ -14,7 +14,7 @@ type PropertySearchBarProps = {
 export function PropertySearchBar({ className = "" }: PropertySearchBarProps) {
   return (
     <form
-      action="#"
+      action="/pages/properties"
       className={`flex flex-col gap-3 bg-white p-4 shadow-[0_8px_24px_rgba(0,0,0,0.08)] lg:flex-row lg:items-center lg:gap-6 lg:p-5 ${className}`.trim()}
     >
       <div className="grid flex-1 gap-3 sm:grid-cols-3 lg:gap-2">

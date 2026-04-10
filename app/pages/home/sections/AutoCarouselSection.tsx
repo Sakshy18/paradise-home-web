@@ -33,7 +33,7 @@ export function AutoCarouselSection() {
                   <p className="mt-1 text-[16px] font-light leading-[1.5] tracking-[-0.02em] text-paradise-dark">{property.price}</p>
                 </div>
 
-                <Button className="px-6 py-3 lg:px-8 lg:py-4">
+                <Button href={property.href} className="px-6 py-3 lg:px-8 lg:py-4">
                   View Details
                 </Button>
               </div>

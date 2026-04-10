@@ -47,7 +47,7 @@ export function TourHouseSection() {
         </div>
 
         <div className="mt-8 flex justify-center lg:mt-12">
-          <Button>
+          <Button href="/pages/contact-us">
             Contact Us
           </Button>
         </div>

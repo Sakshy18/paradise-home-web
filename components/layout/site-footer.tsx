@@ -5,10 +5,12 @@ import Image from "next/image";
 import { primaryNavigation } from "@/lib/data/navigation";
 import { Container } from "@/components/ui/container";
 
-function SocialIcon({ label, children }: { label: string; children: ReactNode }) {
+function SocialIcon({ label, href, children }: { label: string; href: string; children: ReactNode }) {
   return (
     <a
-      href="#"
+      href={href}
+      target="_blank"
+      rel="noreferrer"
       aria-label={label}
       className="inline-flex size-12 items-center justify-center rounded-full bg-paradise-dark text-white transition-[background-color,transform,box-shadow] duration-300 ease-out hover:-translate-y-0.5 hover:bg-black hover:shadow-[0_12px_26px_-14px_rgba(0,0,0,0.7)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-paradise-dark focus-visible:ring-offset-2 active:translate-y-0"
     >
@@ -29,13 +31,13 @@ export function SiteFooter() {
           </p>
 
           <div className="mt-8 flex items-center justify-center gap-4">
-            <SocialIcon label="Facebook">
+            <SocialIcon label="Facebook" href="https://www.facebook.com">
               <Image src="/images/svg/facebook.svg" alt="" aria-hidden="true" width={22} height={22} className="size-7 object-contain" />
             </SocialIcon>
-            <SocialIcon label="Twitter">
+            <SocialIcon label="Twitter" href="https://x.com">
               <Image src="/images/svg/twitter.svg" alt="" aria-hidden="true" width={20} height={20} className="size-5 object-contain" />
             </SocialIcon>
-            <SocialIcon label="Instagram">
+            <SocialIcon label="Instagram" href="https://www.instagram.com">
               <Image src="/images/svg/instagram.svg" alt="" aria-hidden="true" width={22} height={22} className="size-7 object-contain" />
             </SocialIcon>
           </div>
@@ -54,7 +56,7 @@ export function SiteFooter() {
               <Link href="/pages/privacy-policy" className="transition-colors duration-200 hover:text-black">
                 Privacy Policy
               </Link>
-              <Link href="#" className="transition-colors duration-200 hover:text-black">
+              <Link href="/pages/privacy-policy" className="transition-colors duration-200 hover:text-black">
                 Terms &amp; Conditions
               </Link>
             </div>

@@ -27,17 +27,20 @@ export const exploreProperties = [
     title: "Riverside Panorama Villa",
     price: "$250,000",
     image: "/images/png/explore-property-1.jpg",
+    href: "/pages/properties/p1-1",
   },
   {
     id: "explore-2",
     title: "Downtown Skyview Residence",
     price: "$180,000",
     image: "/images/png/explore-property-2.jpg",
+    href: "/pages/properties/p1-2",
   },
   {
     id: "explore-3",
     title: "Henderson Garden Estate",
     price: "$325,000",
     image: "/images/png/explore-property-3.jpg",
+    href: "/pages/properties/p1-3",
   },
 ] as const;
